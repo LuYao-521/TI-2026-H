@@ -1,0 +1,146 @@
+#ifndef APP_STATE_H
+#define APP_STATE_H
+
+#include "app_modes.h"
+#include "ball_control.h"
+#include "chassis.h"
+#include "icm42688.h"
+#include "line_control.h"
+#include "params.h"
+#include "pendulum_feedforward.h"
+#include "vision_protocol.h"
+
+#include <stdbool.h>
+#include <stdint.h>
+
+typedef struct {
+    AppParams params;
+    AppMode selected;
+    AppMode active;
+    bool running;
+    bool oled_ok;
+    bool imu_ok;
+    bool imu_calibrated;
+    bool boot_complete;
+    bool boot_level_started;
+    bool boot_level_complete;
+    bool boot_level_failed;
+    bool calibration_active;
+    bool x42_angle_valid;
+    int16_t manual_duty;
+    int16_t imu_motor_duty;
+    int16_t speed_target;
+    int16_t x42_target_cdeg;
+    uint16_t distance_mm;
+    bool range_ok;
+    uint32_t vision_bytes;
+    uint8_t self_test_step;
+    uint8_t telemetry_divider;
+    uint8_t oled_refresh_divider;
+    uint8_t pid_telemetry_divider;
+    uint8_t pid_gain_telemetry_divider;
+    uint8_t line_telemetry_divider;
+    uint8_t pendulum_telemetry_divider;
+    uint8_t pid_select;
+    uint8_t pid_imu_misses;
+    uint8_t line_imu_misses;
+    uint16_t boot_result_hold_ms;
+    uint32_t boot_elapsed_ms;
+    int32_t boot_level_target_pulses;
+    bool pid_control_running;
+    bool line_control_running;
+    bool line_waiting_imu;
+    bool line_yaw_origin_valid;
+    bool line_slowdown_active;
+    bool line_fast_stop_reached;
+    bool pendulum_control_running;
+    bool pendulum_level_pending;
+    bool ball_control_running;
+    bool ball_timeout;
+    bool ball_have_sequence;
+    uint8_t pendulum_imu_misses;
+    uint8_t ball_positive_frames;
+    uint8_t ball_telemetry_divider;
+    uint8_t q4_telemetry_divider;
+    uint8_t q4_imu_misses;
+    uint8_t q4_fault_code;
+    uint16_t pendulum_stage_elapsed_ms;
+    uint16_t ball_elapsed_ms;
+    uint16_t ball_settle_ms;
+    uint16_t ball_lost_ms;
+    uint16_t ball_frame_elapsed_ms;
+    uint16_t ball_last_sequence;
+    uint16_t q4_ready_ms;
+    uint16_t q4_countdown_ms;
+    uint16_t q4_elapsed_ms;
+    uint16_t q4_stop_elapsed_ms;
+    uint16_t q4_lost_ms;
+    uint16_t q4_frame_elapsed_ms;
+    uint16_t q4_last_sequence;
+    uint32_t q4_control_exec_max_us;
+    uint32_t q4_control_overrun_count;
+    uint32_t q4_imu_miss_total;
+    uint32_t q4_uart_tx_drop_baseline;
+    int16_t pendulum_speed_target_mm_s;
+    int16_t ball_target_x;
+    int16_t ball_actual_x;
+    int16_t ball_pipe_target_cdeg;
+    int16_t q4_actual_x;
+    int16_t q4_pipe_target_cdeg;
+    float pendulum_yaw_origin_deg;
+    float pendulum_current_angle_deg;
+    int16_t pid_speed_target;
+    float pid_yaw_target;
+    float pid_yaw_origin;
+    float pid_speed_output;
+    float pid_yaw_rate_target;
+    float pid_yaw_diff_output;
+    float line_yaw_origin_deg;
+    float line_yaw_progress_deg;
+    float line_start_left_distance_mm;
+    float line_start_right_distance_mm;
+    float q4_start_left_distance_mm;
+    float q4_start_right_distance_mm;
+    float q4_distance_mm;
+    float q4_pass_time_s;
+    float q4_planned_speed_mm_s;
+    float q4_previous_speed_mm_s;
+    float q4_planned_accel_mm_s2;
+    float q4_feedforward_angle_deg;
+    float q4_feedback_angle_deg;
+    float q4_fault_start_speed_mm_s;
+    float q4_last_yaw_differential_mm_s;
+    float q4_motor_left_command;
+    float q4_motor_right_command;
+    float q4_yaw_origin_deg;
+    float q4_yaw_progress_deg;
+    PidTuneScreen pid_screen;
+    ImuData imu;
+    ChassisState chassis;
+    LineControlOutput line;
+    PendulumFeedforward pendulum_feedforward;
+    BallControl ball_control;
+    BallControl q4_ball_control;
+    VisionProtocol vision;
+    PendulumTestStage pendulum_stage;
+    BallTestStage ball_stage;
+    Q4BalanceStage q4_stage;
+    bool q4_have_sequence;
+    bool q4_passed_b;
+    bool q4_ball_escape_active;
+    bool q4_ball_jammed;
+    bool q4_ball_settled;
+    bool q6_capture_active;
+    bool q6_target_valid;
+    uint16_t q6_capture_elapsed_ms;
+    uint16_t q6_capture_sample_count;
+    uint16_t q6_capture_last_sequence;
+    int32_t q6_capture_sum_x;
+    int16_t q6_capture_min_x;
+    int16_t q6_capture_max_x;
+    int16_t q6_target_x;
+    int16_t balance_level_bias_cdeg;
+    uint8_t line_bits;
+} AppState;
+
+#endif

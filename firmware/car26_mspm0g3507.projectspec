@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<projectSpec>
+    <applicability>
+        <when>
+            <context deviceFamily="ARM" deviceId="MSPM0G3507"/>
+        </when>
+    </applicability>
+
+    <project
+        title="CAR26 MSPM0G3507 contest car framework"
+        name="car26_mspm0g3507"
+        configurations="Debug"
+        toolChain="TICLANG"
+        connection="TIXDS110_Connection.xml"
+        device="MSPM0G3507"
+        ignoreDefaultDeviceSettings="true"
+        ignoreDefaultCCSSettings="true"
+        products="MSPM0-SDK;sysconfig"
+        compilerBuildOptions="
+            -I${PROJECT_ROOT}
+            -I${PROJECT_ROOT}/${ConfigName}
+            -I${PROJECT_ROOT}/app
+            -I${PROJECT_ROOT}/bsp
+            -I${PROJECT_ROOT}/control
+            -I${PROJECT_ROOT}/drivers
+            -I${PROJECT_ROOT}/middleware
+            -O2
+            @device.opt
+            -I${COM_TI_MSPM0_SDK_INSTALL_DIR}/source/third_party/CMSIS/Core/Include
+            -I${COM_TI_MSPM0_SDK_INSTALL_DIR}/source
+            -mcpu=cortex-m0plus
+            -march=thumbv6m
+            -mfloat-abi=soft
+            -mthumb
+            -Wall
+            -Wextra
+            -Werror
+            -std=c11
+        "
+        linkerBuildOptions="
+            -ldevice.cmd.genlibs
+            -L${COM_TI_MSPM0_SDK_INSTALL_DIR}/source
+            -L${PROJECT_ROOT}
+            -L${PROJECT_BUILD_DIR}
+            -Wl,--rom_model
+            -Wl,--warn_sections
+            -L${CG_TOOL_ROOT}/lib
+            -llibc.a
+        "
+        sysConfigBuildOptions="
+            --output .
+            --product ${COM_TI_MSPM0_SDK_INSTALL_DIR}/.metadata/product.json
+            --compiler ticlang
+        "
+        sourceLookupPath="${COM_TI_MSPM0_SDK_INSTALL_DIR}/source/ti/driverlib"
+        description="MSPM0G3507 two-wheel contest car hardware and control framework">
+        <property name="buildProfile" value="release"/>
+        <property name="isHybrid" value="true"/>
+
+        <file path="app/main.c" action="copy" openOnCreation="true"/>
+        <file path="config/framework.syscfg" action="copy" openOnCreation="true"/>
+        <file path="config/device_linker.cmd" action="copy"/>
+        <file path="README.md" action="copy" openOnCreation="true"/>
+        <file path="build_check.ps1" action="copy"/>
+
+        <file path="app/app.c" action="copy"/>
+        <file path="app/app_ball_test.c" action="copy"/>
+        <file path="app/app_ball_test.h" action="copy"/>
+        <file path="app/app.h" action="copy"/>
+        <file path="app/app_commands.c" action="copy"/>
+        <file path="app/app_commands.h" action="copy"/>
+        <file path="app/app_control.c" action="copy"/>
+        <file path="app/app_control.h" action="copy"/>
+        <file path="app/app_display.c" action="copy"/>
+        <file path="app/app_display.h" action="copy"/>
+        <file path="app/app_input.c" action="copy"/>
+        <file path="app/app_input.h" action="copy"/>
+        <file path="app/app_internal.h" action="copy"/>
+        <file path="app/app_modes.h" action="copy"/>
+        <file path="app/app_pendulum_test.c" action="copy"/>
+        <file path="app/app_pendulum_test.h" action="copy"/>
+        <file path="app/app_q2_fast.c" action="copy"/>
+        <file path="app/app_q2_fast.h" action="copy"/>
+        <file path="app/app_q4_balance.c" action="copy"/>
+        <file path="app/app_q4_balance.h" action="copy"/>
+        <file path="app/app_state.h" action="copy"/>
+        <file path="app/menu_ui.c" action="copy"/>
+        <file path="app/menu_ui.h" action="copy"/>
+
+        <file path="bsp/board_config.h" action="copy"/>
+        <file path="bsp/board_io.c" action="copy"/>
+        <file path="bsp/board_io.h" action="copy"/>
+        <file path="bsp/timebase.c" action="copy"/>
+        <file path="bsp/timebase.h" action="copy"/>
+        <file path="bsp/x42_pulse_bsp.c" action="copy"/>
+        <file path="bsp/x42_pulse_bsp.h" action="copy"/>
+
+        <file path="control/chassis.c" action="copy"/>
+        <file path="control/chassis.h" action="copy"/>
+        <file path="control/pid.c" action="copy"/>
+        <file path="control/pid.h" action="copy"/>
+        <file path="control/speed_control.c" action="copy"/>
+        <file path="control/speed_control.h" action="copy"/>
+        <file path="control/yaw_control.c" action="copy"/>
+        <file path="control/yaw_control.h" action="copy"/>
+
+        <file path="drivers/encoder.c" action="copy"/>
+        <file path="drivers/encoder.h" action="copy"/>
+        <file path="drivers/hcsr04.c" action="copy"/>
+        <file path="drivers/hcsr04.h" action="copy"/>
+        <file path="drivers/i2c_bus.c" action="copy"/>
+        <file path="drivers/i2c_bus.h" action="copy"/>
+        <file path="drivers/icm42688.c" action="copy"/>
+        <file path="drivers/icm42688.h" action="copy"/>
+        <file path="drivers/motor.c" action="copy"/>
+        <file path="drivers/motor.h" action="copy"/>
+        <file path="drivers/oled.c" action="copy"/>
+        <file path="drivers/oled.h" action="copy"/>
+        <file path="drivers/uart_link.c" action="copy"/>
+        <file path="drivers/uart_link.h" action="copy"/>
+        <file path="drivers/x42_feedback.c" action="copy"/>
+        <file path="drivers/x42_feedback.h" action="copy"/>
+        <file path="drivers/x42_stepper.c" action="copy"/>
+        <file path="drivers/x42_stepper.h" action="copy"/>
+
+        <file path="middleware/command.c" action="copy"/>
+        <file path="middleware/command.h" action="copy"/>
+        <file path="middleware/ball_control.c" action="copy"/>
+        <file path="middleware/ball_control.h" action="copy"/>
+        <file path="middleware/imu_health.c" action="copy"/>
+        <file path="middleware/imu_health.h" action="copy"/>
+        <file path="middleware/line_control.c" action="copy"/>
+        <file path="middleware/line_control.h" action="copy"/>
+        <file path="middleware/params.c" action="copy"/>
+        <file path="middleware/params.h" action="copy"/>
+        <file path="middleware/pendulum_kinematics.c" action="copy"/>
+        <file path="middleware/pendulum_kinematics.h" action="copy"/>
+        <file path="middleware/pendulum_feedforward.c" action="copy"/>
+        <file path="middleware/pendulum_feedforward.h" action="copy"/>
+        <file path="middleware/pendulum_lut.c" action="copy"/>
+        <file path="middleware/pendulum_lut.h" action="copy"/>
+        <file path="middleware/telemetry.c" action="copy"/>
+        <file path="middleware/telemetry.h" action="copy"/>
+        <file path="middleware/vision_protocol.c" action="copy"/>
+        <file path="middleware/vision_protocol.h" action="copy"/>
+    </project>
+</projectSpec>

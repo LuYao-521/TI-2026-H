@@ -1,0 +1,191 @@
+/**
+ * TI PCB V1.0 unified hardware framework.
+ * Target: TianMengXing MSPM0G3507, LQFP-64, no RTOS.
+ */
+//@cliArgs --device "MSPM0G350X" --package "LQFP-64(PM)" --part "Default"
+//@v2CliArgs --device "MSPM0G3507" --package "LQFP-64(PM)"
+// @cliArgs --board /ti/boards/LP_MSPM0G3507 --rtos nortos
+
+const GPIO   = scripting.addModule("/ti/driverlib/GPIO", {}, false);
+const PWM    = scripting.addModule("/ti/driverlib/PWM", {}, false);
+const I2C    = scripting.addModule("/ti/driverlib/I2C", {}, false);
+const SPI    = scripting.addModule("/ti/driverlib/SPI", {}, false);
+const UART   = scripting.addModule("/ti/driverlib/UART", {}, false);
+const SYSCTL = scripting.addModule("/ti/driverlib/SYSCTL");
+
+const GPIO_MOTOR = GPIO.addInstance();
+const GPIO_ENC   = GPIO.addInstance();
+const GPIO_LINE  = GPIO.addInstance();
+const GPIO_KEYS  = GPIO.addInstance();
+const GPIO_MISC  = GPIO.addInstance();
+const GPIO_X42   = GPIO.addInstance();
+
+const PWM_MOTOR  = PWM.addInstance();
+const PWM_X42    = PWM.addInstance();
+const I2C_OLED   = I2C.addInstance();
+const I2C_EXT    = I2C.addInstance();
+const SPI_IMU    = SPI.addInstance();
+const UART_RADIO = UART.addInstance();
+const UART_VISION = UART.addInstance();
+const UART_X42 = UART.addInstance();
+
+const Board = scripting.addModule("/ti/driverlib/Board", {}, false);
+
+/* Keep the default 32 MHz clock. It is sufficient for the 1 ms scheduler,
+ * 20 kHz motor PWM and all configured serial links. */
+SYSCTL.forceDefaultClkConfig = true;
+SYSCTL.clockTreeEn = true;
+SYSCTL.validateClkStatus = true;
+
+/* TB6612 direction outputs: A channel is LEFT, B channel is RIGHT. */
+GPIO_MOTOR.$name = "GPIO_MOTOR_DIR";
+GPIO_MOTOR.associatedPins.create(4);
+GPIO_MOTOR.associatedPins[0].$name = "AIN1";
+GPIO_MOTOR.associatedPins[0].initialValue = "CLEARED";
+GPIO_MOTOR.associatedPins[0].pin.$assign = "PA13";
+GPIO_MOTOR.associatedPins[1].$name = "AIN2";
+GPIO_MOTOR.associatedPins[1].initialValue = "CLEARED";
+GPIO_MOTOR.associatedPins[1].pin.$assign = "PA12";
+GPIO_MOTOR.associatedPins[2].$name = "BIN1";
+GPIO_MOTOR.associatedPins[2].initialValue = "CLEARED";
+GPIO_MOTOR.associatedPins[2].pin.$assign = "PB0";
+GPIO_MOTOR.associatedPins[3].$name = "BIN2";
+GPIO_MOTOR.associatedPins[3].initialValue = "CLEARED";
+GPIO_MOTOR.associatedPins[3].pin.$assign = "PB1";
+
+/* Four-times quadrature decoding is performed in the shared GPIO ISR. */
+GPIO_ENC.$name = "GPIO_ENCODER";
+GPIO_ENC.associatedPins.create(4);
+const encPins = ["PA15", "PA16", "PA17", "PA24"];
+const encNames = ["LEFT_A", "LEFT_B", "RIGHT_A", "RIGHT_B"];
+for (let i = 0; i < 4; i++) {
+    GPIO_ENC.associatedPins[i].$name = encNames[i];
+    GPIO_ENC.associatedPins[i].direction = "INPUT";
+    GPIO_ENC.associatedPins[i].interruptEn = true;
+    GPIO_ENC.associatedPins[i].polarity = "RISE_FALL";
+    GPIO_ENC.associatedPins[i].pin.$assign = encPins[i];
+}
+
+/* Eight digital line inputs, ordered left to right on the PCB. */
+GPIO_LINE.$name = "GPIO_LINE";
+GPIO_LINE.associatedPins.create(8);
+const linePins = ["PB25", "PB24", "PB20", "PA14", "PB18", "PB19", "PB10", "PA7"];
+for (let i = 0; i < 8; i++) {
+    GPIO_LINE.associatedPins[i].$name = "S" + i;
+    GPIO_LINE.associatedPins[i].direction = "INPUT";
+    GPIO_LINE.associatedPins[i].pin.$assign = linePins[i];
+}
+
+/* OLED menu keys. PA18 long press is handled as emergency stop. */
+GPIO_KEYS.$name = "GPIO_KEYS";
+GPIO_KEYS.associatedPins.create(4);
+const keyPins = ["PA30", "PB11", "PB14", "PA18"];
+const keyNames = ["UP", "DOWN", "OK", "BACK"];
+for (let i = 0; i < 4; i++) {
+    GPIO_KEYS.associatedPins[i].$name = keyNames[i];
+    GPIO_KEYS.associatedPins[i].direction = "INPUT";
+    GPIO_KEYS.associatedPins[i].internalResistor = "PULL_UP";
+    GPIO_KEYS.associatedPins[i].pin.$assign = keyPins[i];
+}
+
+/* Discrete outputs. PA8/PA9 are reserved for the X42S UART below. */
+GPIO_MISC.$name = "GPIO_MISC";
+GPIO_MISC.associatedPins.create(4);
+GPIO_MISC.associatedPins[0].$name = "LED1";
+GPIO_MISC.associatedPins[0].initialValue = "SET";
+GPIO_MISC.associatedPins[0].pin.$assign = "PA25";
+GPIO_MISC.associatedPins[1].$name = "LED2";
+GPIO_MISC.associatedPins[1].initialValue = "SET";
+GPIO_MISC.associatedPins[1].pin.$assign = "PB27";
+GPIO_MISC.associatedPins[2].$name = "BUZZER";
+GPIO_MISC.associatedPins[2].initialValue = "CLEARED";
+GPIO_MISC.associatedPins[2].pin.$assign = "PB17";
+GPIO_MISC.associatedPins[3].$name = "IMU_CS";
+GPIO_MISC.associatedPins[3].initialValue = "SET";
+GPIO_MISC.associatedPins[3].pin.$assign = "PB26";
+
+/* X42S standard pulse-input version: PB8=Stp and PB9=Dir. */
+GPIO_X42.$name = "GPIO_X42_DIR";
+GPIO_X42.associatedPins.create(1);
+GPIO_X42.associatedPins[0].$name = "DIR";
+GPIO_X42.associatedPins[0].initialValue = "CLEARED";
+GPIO_X42.associatedPins[0].pin.$assign = "PB9";
+
+/* 32 MHz / 1600 = 20 kHz. PB15/PB16 are PWMA/PWMB. */
+PWM_MOTOR.$name = "MOTOR_PWM";
+PWM_MOTOR.timerCount = 1600;
+PWM_MOTOR.timerStartTimer = false;
+PWM_MOTOR.peripheral.$assign = "TIMG8";
+PWM_MOTOR.peripheral.ccp0Pin.$assign = "PB15";
+PWM_MOTOR.peripheral.ccp1Pin.$assign = "PB16";
+PWM_MOTOR.PWM_CHANNEL_0.$name = "LEFT_PWM";
+PWM_MOTOR.PWM_CHANNEL_0.dutyCycle = 0;
+PWM_MOTOR.PWM_CHANNEL_0.invert = false;
+PWM_MOTOR.PWM_CHANNEL_1.$name = "RIGHT_PWM";
+PWM_MOTOR.PWM_CHANNEL_1.dutyCycle = 0;
+PWM_MOTOR.PWM_CHANNEL_1.invert = false;
+
+/* X42S Stp hardware pulse output. Runtime code changes period and counts
+ * zero events; the timer remains stopped when no finite move is active. */
+PWM_X42.$name = "X42_PULSE";
+PWM_X42.clockPrescale = 1;
+PWM_X42.timerCount = 6400;
+PWM_X42.timerStartTimer = false;
+PWM_X42.ccIndex = [0];
+PWM_X42.peripheral.$assign = "TIMA0";
+PWM_X42.peripheral.ccp0Pin.$assign = "PB8";
+PWM_X42.PWM_CHANNEL_0.$name = "STP";
+PWM_X42.PWM_CHANNEL_0.dutyCycle = 50;
+
+/* SSD1306 OLED on the dedicated I2C0 header. */
+I2C_OLED.$name = "OLED_I2C";
+I2C_OLED.basicEnableController = true;
+I2C_OLED.basicControllerBusSpeed = 400000;
+I2C_OLED.advAnalogGlitchFilter = "DISABLED";
+I2C_OLED.peripheral.$assign = "I2C0";
+I2C_OLED.peripheral.sdaPin.$assign = "PA28";
+I2C_OLED.peripheral.sclPin.$assign = "PA31";
+
+/* Spare I2C header on PA10/PA11. No device is initialized by default. */
+I2C_EXT.$name = "EXT_I2C";
+I2C_EXT.basicEnableController = true;
+I2C_EXT.basicControllerBusSpeed = 400000;
+I2C_EXT.advAnalogGlitchFilter = "DISABLED";
+I2C_EXT.peripheral.$assign = "I2C1";
+I2C_EXT.peripheral.sdaPin.$assign = "PA10";
+I2C_EXT.peripheral.sclPin.$assign = "PA11";
+
+/* ICM42688P: SPI1 mode 0, 1 MHz, software controlled CS on PB26. */
+SPI_IMU.$name = "IMU_SPI";
+SPI_IMU.targetBitRate = 1000000;
+SPI_IMU.peripheral.$assign = "SPI1";
+SPI_IMU.peripheral.sclkPin.$assign = "PB23";
+SPI_IMU.peripheral.mosiPin.$assign = "PB22";
+SPI_IMU.peripheral.misoPin.$assign = "PB21";
+
+/* Zhuifei V2.4 wireless serial. */
+UART_RADIO.$name = "RADIO_UART";
+UART_RADIO.targetBaudRate = 115200;
+UART_RADIO.enableFIFO = false;
+UART_RADIO.enabledInterrupts = ["RX"];
+UART_RADIO.peripheral.$assign = "UART2";
+UART_RADIO.peripheral.txPin.$assign = "PA21";
+UART_RADIO.peripheral.rxPin.$assign = "PA22";
+
+/* MaixCAM Pro link reserved for the vision team. */
+UART_VISION.$name = "VISION_UART";
+UART_VISION.targetBaudRate = 115200;
+UART_VISION.enableFIFO = false;
+UART_VISION.enabledInterrupts = ["RX"];
+UART_VISION.peripheral.$assign = "UART3";
+UART_VISION.peripheral.txPin.$assign = "PB2";
+UART_VISION.peripheral.rxPin.$assign = "PB3";
+
+/* X42S Emm5.0 free-protocol feedback on the former HC-SR04 header. */
+UART_X42.$name = "X42_UART";
+UART_X42.targetBaudRate = 115200;
+UART_X42.enableFIFO = false;
+UART_X42.enabledInterrupts = ["RX"];
+UART_X42.peripheral.$assign = "UART1";
+UART_X42.peripheral.txPin.$assign = "PA8";
+UART_X42.peripheral.rxPin.$assign = "PA9";

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 390" role="img" aria-labelledby="head note">
+  <title id="head">H 题赛道与平衡机构示意图</title>
+  <desc id="note">顺时针从 A 前往 B，直道长 1.5 米。钢球向左为正，右侧铰点固定。左侧步进电机通过曲柄和连杆调整摆杆。</desc>
+  <defs>
+    <pattern id="ticks" width="8" height="12" patternUnits="userSpaceOnUse" x="884" y="190"><path d="M0 0v8" stroke="#9fcacb" stroke-width="2"/></pattern>
+    <linearGradient id="ball" x2=".5" y2="1"><stop stop-color="#d9fbf7"/><stop offset=".46" stop-color="#8bcbc9"/><stop offset="1" stop-color="#426b7a"/></linearGradient>
+    <style>
+      text{font-family:'Segoe UI','Microsoft YaHei','Noto Sans CJK SC',sans-serif;fill:#153247;font-size:19px}
+      .h{font-size:25px;font-weight:700}.n{font-size:17px;fill:#4b6373}.b{fill:#00766b;font-weight:700}.a{fill:#af491d;font-weight:700}
+      .dim{stroke:#879caa;fill:none;stroke-width:1.5}.dash{stroke-dasharray:5 5}.joint{fill:white;stroke:#17374a;stroke-width:4}
+    </style>
+  </defs>
+  <rect width="1200" height="390" rx="20" fill="#f2f7f9"/>
+  <path d="M548 30V360" stroke="#cedde3" stroke-width="2"/>
+  <text x="34" y="48" class="h">01　顺时针循迹</text>
+  <text x="34" y="79" class="n">A 点起步 · 两段直道与两个半圆</text>
+  <g stroke-linecap="round">
+    <path d="M150 133H396a82 82 0 0 1 0 164H150a82 82 0 0 1 0-164Z" fill="none" stroke="#193448" stroke-width="10"/>
+    <path d="M150 120v26" stroke="#c55421" stroke-width="8"/>
+    <path d="M150 133V297M396 133V297" class="dim dash"/>
+    <path d="M150 188H396m-246 -7v14m246 -14v14M396 215h82" class="dim"/>
+    <path d="M165 126h64v14h-64z" fill="#008679"/>
+    <path d="M222 118l24 15-24 15z" fill="#008679"/>
+    <path d="M343 283l-22 14 22 14zM464 216l14 21 14-21zM54 214l14-21 14 21z" fill="#008679"/>
+  </g>
+  <g text-anchor="middle">
+    <text x="150" y="114" class="a">A</text><text x="396" y="114" class="b">B</text>
+    <text x="396" y="329">C</text><text x="150" y="329">D</text>
+    <text x="273" y="176" class="b">1.50 m</text>
+    <text x="432" y="205" class="n">0.50 m</text>
+    <text x="273" y="245">约 6.14 m / 圈</text>
+    <text x="273" y="362" class="n">Q2 回到 A 停车　·　Q4 过 B 记时</text>
+  </g>
+  <text x="580" y="48" class="h">02　钢球位置与摆杆</text>
+  <text x="580" y="79" class="n">主控坐标 X / mm · 水平位侧视示意</text>
+  <g text-anchor="middle">
+    <text x="804" y="125" class="b">+50</text><text x="884" y="125">0</text><text x="964" y="125" class="a">−50</text>
+    <path d="M804 135v55m80-55v55m80-55v55" class="dim dash"/>
+    <path d="M766 152H697M1002 152h69" stroke="#697f8a" stroke-width="2"/>
+    <path d="M694 152l14-7v14z" fill="#00766b"/><path d="M1074 152l-14-7v14z" fill="#af491d"/>
+    <text x="729" y="139" class="b">电机端</text><text x="1036" y="139" class="a">固定端</text>
+  </g>
+  <path d="M655 190h458v14H655z" fill="#1c4357"/>
+  <path d="M684 190h400v12H684z" fill="url(#ticks)"/>
+  <path d="M684 190v-17m400 17v-17" stroke="#1c4357" stroke-width="6"/>
+  <circle cx="884" cy="176" r="13" fill="url(#ball)" stroke="#194258" stroke-width="2"/>
+  <path d="M1113 190l-24 89h48z" fill="#d0dfe5" stroke="#72909e" stroke-width="2"/>
+  <path d="M1082 280h62" stroke="#193448" stroke-width="5"/>
+  <path d="M655 190v34" stroke="#193448" stroke-width="9"/>
+  <path d="M655 224v57" stroke="#038578" stroke-width="10"/>
+  <circle cx="717" cy="283" r="29" fill="#deebef" stroke="#72909e" stroke-width="2"/>
+  <path d="M655 281l62 2" stroke="#c55421" stroke-width="11"/>
+  <g class="joint"><circle cx="655" cy="190" r="6"/><circle cx="655" cy="224" r="6"/><circle cx="655" cy="281" r="6"/><circle cx="717" cy="283" r="7"/><circle cx="1113" cy="190" r="7"/></g>
+  <g class="dim"><path d="M642 252H610v14M685 293v27M747 283h26M1095 250h-33"/></g>
+  <text x="584" y="288" class="b">连杆</text>
+  <text x="685" y="343" class="a" text-anchor="middle">曲柄</text>
+  <text x="785" y="290">X42S 电机轴</text>
+  <text x="1052" y="257" text-anchor="end">铰点</text>
+  <text x="785" y="342" class="n">相机发送 +10 → 主控显示 −10</text>
+</svg>

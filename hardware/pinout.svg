@@ -1,0 +1,1005 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1710" height="1260" viewBox="-880 -500 5700 4200" role="img" aria-labelledby="title">
+<title id="title">TI PCB V1.0 元件面接线定位图</title>
+<rect x="-880" y="-500" width="5700" height="4200" fill="#ffffff"/>
+<g font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<rect width="3937.0079" height="3267.7165" rx="236.2205" fill="#eff6f7" stroke="#123248" stroke-width="12"/>
+<text x="-808" y="-315" font-size="112" text-anchor="start" font-weight="600" fill="#123248">TI PCB V1.0</text>
+<text x="-808" y="-181" font-size="63" text-anchor="start" font-weight="600" fill="#006c67">元件面朝上   /   方形标记 1 脚</text>
+<polyline points="670,-163 670,-52 670,80" fill="none" stroke="#6b8999" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="670" y="-213" font-size="70" text-anchor="middle" font-weight="600" fill="#123248">SW3  电源</text>
+<polyline points="1210,-163 1420,-52 1420,6" fill="none" stroke="#6b8999" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1210" y="-213" font-size="70" text-anchor="middle" font-weight="600" fill="#123248">H5  STP</text>
+<polyline points="1660,-163 1520,-52 1520,6" fill="none" stroke="#6b8999" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1660" y="-213" font-size="70" text-anchor="middle" font-weight="600" fill="#123248">H4  DIR</text>
+<polyline points="2310,-163 2130,-52 2130,6" fill="none" stroke="#6b8999" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="2310" y="-213" font-size="70" text-anchor="middle" font-weight="600" fill="#123248">H1–3  循迹 →</text>
+<polyline points="3130,-163 2980,-52 2980,107" fill="none" stroke="#6b8999" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="3130" y="-213" font-size="70" text-anchor="middle" font-weight="600" fill="#123248">P2  ← IMU</text>
+<text x="2080" y="-338" font-size="61" text-anchor="middle" font-weight="600" fill="#006c67">H1 信号    /    H2 +5V    /    H3 GND</text>
+<polyline points="885,3205 885,3360" fill="none" stroke="#6b8999" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="885" y="3460" font-size="70" text-anchor="middle" font-weight="600" fill="#123248">U6  TB6612</text>
+<polyline points="1710,3005 1710,3360" fill="none" stroke="#6b8999" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1710" y="3460" font-size="70" text-anchor="middle" font-weight="600" fill="#123248">U8  左轮 →</text>
+<polyline points="2400,2898 2400,3360" fill="none" stroke="#6b8999" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="2400" y="3460" font-size="70" text-anchor="middle" font-weight="600" fill="#123248">U5  OLED →</text>
+<polyline points="3040,3005 3040,3360" fill="none" stroke="#6b8999" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="3040" y="3460" font-size="70" text-anchor="middle" font-weight="600" fill="#123248">U7  右轮 →</text>
+<polyline points="-105,570 155,570" fill="none" stroke="#6b8999" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="-146" y="594" font-size="70" text-anchor="end" font-weight="600" fill="#123248">CON1  XT30</text>
+<polyline points="-105,1140 24,1140" fill="none" stroke="#6b8999" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="-146" y="1164" font-size="70" text-anchor="end" font-weight="600" fill="#123248">P1  电源</text>
+<polyline points="-105,1544 95,1544" fill="none" stroke="#6b8999" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="-146" y="1568" font-size="70" text-anchor="end" font-weight="600" fill="#123248">KEY4  返回</text>
+<polyline points="-105,1846 95,1846" fill="none" stroke="#6b8999" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="-146" y="1870" font-size="70" text-anchor="end" font-weight="600" fill="#123248">KEY3  确认</text>
+<polyline points="-105,2111 95,2111" fill="none" stroke="#6b8999" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="-146" y="2135" font-size="70" text-anchor="end" font-weight="600" fill="#123248">KEY2  上</text>
+<polyline points="-105,2385 95,2385" fill="none" stroke="#6b8999" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="-146" y="2409" font-size="70" text-anchor="end" font-weight="600" fill="#123248">KEY1  下</text>
+<polyline points="-105,2930 206,2930" fill="none" stroke="#6b8999" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="-146" y="2954" font-size="70" text-anchor="end" font-weight="600" fill="#123248">H10  供电</text>
+<polyline points="3520,400 4035,400" fill="none" stroke="#6b8999" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="4070" y="424" font-size="70" text-anchor="start" font-weight="600" fill="#123248">H9  I²C 备用 ↓</text>
+<polyline points="3370,1430 4035,1430" fill="none" stroke="#6b8999" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="4070" y="1454" font-size="70" text-anchor="start" font-weight="600" fill="#123248">BUZZER1</text>
+<polyline points="3827,1735 4035,1735" fill="none" stroke="#6b8999" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="4070" y="1759" font-size="70" text-anchor="start" font-weight="600" fill="#123248">PB2  LED</text>
+<polyline points="3827,1914 4035,1914" fill="none" stroke="#6b8999" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="4070" y="1938" font-size="70" text-anchor="start" font-weight="600" fill="#123248">R4</text>
+<polyline points="3565,2424 3565,2250 4035,2250" fill="none" stroke="#6b8999" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="4070" y="2274" font-size="70" text-anchor="start" font-weight="600" fill="#123248">H7  无线 ↓</text>
+<polyline points="3810,2620 4035,2620" fill="none" stroke="#6b8999" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="4070" y="2644" font-size="70" text-anchor="start" font-weight="600" fill="#123248">H6  X42S ↓</text>
+<polyline points="3665,2817 3665,2990 4035,2990" fill="none" stroke="#6b8999" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="4070" y="3014" font-size="70" text-anchor="start" font-weight="600" fill="#123248">H8  视觉 ↓</text>
+<text x="4690" y="3210" font-size="59" text-anchor="end" font-weight="600" fill="#006c67">三列从左到右</text>
+<text x="4690" y="3300" font-size="65" text-anchor="end" font-weight="600" fill="#006c67">H7  /  H8  /  H6</text>
+<text x="675" y="1205" font-size="70" text-anchor="middle" font-weight="600" fill="#123248">U9</text>
+<text x="675" y="1300" font-size="62" text-anchor="middle" font-weight="600" fill="#006c67">P03B</text>
+<text x="310" y="2565" font-size="57" text-anchor="middle" font-weight="600" fill="#bc481a">+5V</text>
+<text x="2390" y="1510" font-size="98" text-anchor="middle" font-weight="600" fill="#123248">U1    /    MSPM0G3507</text>
+<text x="2390" y="1640" font-size="67" text-anchor="middle" font-weight="600" fill="#006c67">天猛星开发板</text>
+<text x="2380" y="610" font-size="65" text-anchor="middle" font-weight="600" fill="#123248">U3</text>
+<text x="2380" y="2455" font-size="65" text-anchor="middle" font-weight="600" fill="#123248">U2</text>
+<text x="1120" y="223" font-size="53" text-anchor="middle" font-weight="600" fill="#123248">PB1</text>
+<text x="1270" y="475" font-size="53" text-anchor="middle" font-weight="600" fill="#123248">R5</text>
+<text x="3160" y="1745" font-size="58" text-anchor="start" font-weight="600" fill="#123248">Q1</text>
+<text x="3160" y="1850" font-size="58" text-anchor="start" font-weight="600" fill="#123248">R1</text>
+<text x="1470" y="2888" font-size="56" text-anchor="middle" font-weight="600" fill="#123248">C1*</text>
+<text x="2810" y="2888" font-size="56" text-anchor="middle" font-weight="600" fill="#123248">C2*</text>
+<text x="-808" y="3450" font-size="60" text-anchor="start" font-weight="600" fill="#006c67">* C1、C2 在底层</text>
+<text x="2390" y="1980" font-size="56" text-anchor="middle" font-weight="600" fill="#006c67">信号</text>
+<text x="2650" y="1980" font-size="56" text-anchor="middle" font-weight="600" fill="#405582">GND</text>
+<text x="2110" y="1980" font-size="56" text-anchor="middle" font-weight="600" fill="#bc481a">电源</text>
+<text x="1970" y="3632" font-size="60" text-anchor="middle" font-weight="600" fill="#476371">仅标焊盘中心与接口位置    /    颜色按网络分组    /    接线请按焊盘编号查表</text>
+<g fill="#bc481a"><title>BUZZER1.1  +5V</title>
+<rect x="3292.6" y="1398.0" width="64" height="64"/>
+<circle cx="3324.6" cy="1430.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>BUZZER1.2  $1N168</title>
+<circle cx="3025.4" cy="1430.0" r="32"/>
+<circle cx="3025.4" cy="1430.0" r="10" fill="white"/></g>
+<g fill="#405582"><title>C1.1  GND</title>
+<rect x="1720.56" y="2853.0" width="44" height="44"/>
+<circle cx="1742.56" cy="2875.0" r="7" fill="white"/></g>
+<g fill="#bc481a"><title>C1.2  +5V</title>
+<circle cx="1687.44" cy="2875.0" r="22"/>
+<circle cx="1687.44" cy="2875.0" r="7" fill="white"/></g>
+<g fill="#405582"><title>C2.1  GND</title>
+<rect x="3045.56" y="2853.0" width="44" height="44"/>
+<circle cx="3067.56" cy="2875.0" r="7" fill="white"/></g>
+<g fill="#bc481a"><title>C2.2  +5V</title>
+<circle cx="3012.44" cy="2875.0" r="22"/>
+<circle cx="3012.44" cy="2875.0" r="7" fill="white"/></g>
+<g fill="#bc481a"><title>CON1.1  12VI</title>
+<rect x="236.43" y="439.57" width="64" height="64"/>
+<circle cx="268.43" cy="471.57" r="10" fill="white"/></g>
+<g fill="#405582"><title>CON1.2  GND</title>
+<circle cx="268.43" cy="668.41" r="32"/>
+<circle cx="268.43" cy="668.41" r="10" fill="white"/></g>
+<g fill="#a4b4bf"><title>CON1.3  NC</title>
+<circle cx="71.57" cy="786.53" r="32"/>
+<circle cx="71.57" cy="786.53" r="10" fill="white"/></g>
+<g fill="#a4b4bf"><title>CON1.4  NC</title>
+<circle cx="71.57" cy="353.47" r="32"/>
+<circle cx="71.57" cy="353.47" r="10" fill="white"/></g>
+<g fill="#006c67"><title>H1.1  B25</title>
+<rect x="1688.0" y="18.0" width="64" height="64"/>
+<circle cx="1720.0" cy="50.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>H1.2  B24</title>
+<circle cx="1820.0" cy="50.0" r="32"/>
+<circle cx="1820.0" cy="50.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>H1.3  B20</title>
+<circle cx="1920.0" cy="50.0" r="32"/>
+<circle cx="1920.0" cy="50.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>H1.4  A14</title>
+<circle cx="2020.0" cy="50.0" r="32"/>
+<circle cx="2020.0" cy="50.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>H1.5  B18</title>
+<circle cx="2120.0" cy="50.0" r="32"/>
+<circle cx="2120.0" cy="50.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>H1.6  B19</title>
+<circle cx="2220.0" cy="50.0" r="32"/>
+<circle cx="2220.0" cy="50.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>H1.7  B10</title>
+<circle cx="2320.0" cy="50.0" r="32"/>
+<circle cx="2320.0" cy="50.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>H1.8  A7</title>
+<circle cx="2420.0" cy="50.0" r="32"/>
+<circle cx="2420.0" cy="50.0" r="10" fill="white"/></g>
+<g fill="#bc481a"><title>H10.1  VCC</title>
+<rect x="328.0" y="3148.0" width="64" height="64"/>
+<circle cx="360.0" cy="3180.0" r="10" fill="white"/></g>
+<g fill="#bc481a"><title>H10.10  +5V</title>
+<circle cx="260.0" cy="2780.0" r="32"/>
+<circle cx="260.0" cy="2780.0" r="10" fill="white"/></g>
+<g fill="#bc481a"><title>H10.11  +5V</title>
+<circle cx="360.0" cy="2680.0" r="32"/>
+<circle cx="360.0" cy="2680.0" r="10" fill="white"/></g>
+<g fill="#bc481a"><title>H10.12  +5V</title>
+<circle cx="260.0" cy="2680.0" r="32"/>
+<circle cx="260.0" cy="2680.0" r="10" fill="white"/></g>
+<g fill="#bc481a"><title>H10.2  VCC</title>
+<circle cx="260.0" cy="3180.0" r="32"/>
+<circle cx="260.0" cy="3180.0" r="10" fill="white"/></g>
+<g fill="#bc481a"><title>H10.3  VCC</title>
+<circle cx="360.0" cy="3080.0" r="32"/>
+<circle cx="360.0" cy="3080.0" r="10" fill="white"/></g>
+<g fill="#bc481a"><title>H10.4  VCC</title>
+<circle cx="260.0" cy="3080.0" r="32"/>
+<circle cx="260.0" cy="3080.0" r="10" fill="white"/></g>
+<g fill="#405582"><title>H10.5  GND</title>
+<circle cx="360.0" cy="2980.0" r="32"/>
+<circle cx="360.0" cy="2980.0" r="10" fill="white"/></g>
+<g fill="#405582"><title>H10.6  GND</title>
+<circle cx="260.0" cy="2980.0" r="32"/>
+<circle cx="260.0" cy="2980.0" r="10" fill="white"/></g>
+<g fill="#405582"><title>H10.7  GND</title>
+<circle cx="360.0" cy="2880.0" r="32"/>
+<circle cx="360.0" cy="2880.0" r="10" fill="white"/></g>
+<g fill="#405582"><title>H10.8  GND</title>
+<circle cx="260.0" cy="2880.0" r="32"/>
+<circle cx="260.0" cy="2880.0" r="10" fill="white"/></g>
+<g fill="#bc481a"><title>H10.9  +5V</title>
+<circle cx="360.0" cy="2780.0" r="32"/>
+<circle cx="360.0" cy="2780.0" r="10" fill="white"/></g>
+<g fill="#bc481a"><title>H2.1  +5V</title>
+<rect x="1688.0" y="118.0" width="64" height="64"/>
+<circle cx="1720.0" cy="150.0" r="10" fill="white"/></g>
+<g fill="#bc481a"><title>H2.2  +5V</title>
+<circle cx="1820.0" cy="150.0" r="32"/>
+<circle cx="1820.0" cy="150.0" r="10" fill="white"/></g>
+<g fill="#bc481a"><title>H2.3  +5V</title>
+<circle cx="1920.0" cy="150.0" r="32"/>
+<circle cx="1920.0" cy="150.0" r="10" fill="white"/></g>
+<g fill="#bc481a"><title>H2.4  +5V</title>
+<circle cx="2020.0" cy="150.0" r="32"/>
+<circle cx="2020.0" cy="150.0" r="10" fill="white"/></g>
+<g fill="#bc481a"><title>H2.5  +5V</title>
+<circle cx="2120.0" cy="150.0" r="32"/>
+<circle cx="2120.0" cy="150.0" r="10" fill="white"/></g>
+<g fill="#bc481a"><title>H2.6  +5V</title>
+<circle cx="2220.0" cy="150.0" r="32"/>
+<circle cx="2220.0" cy="150.0" r="10" fill="white"/></g>
+<g fill="#bc481a"><title>H2.7  +5V</title>
+<circle cx="2320.0" cy="150.0" r="32"/>
+<circle cx="2320.0" cy="150.0" r="10" fill="white"/></g>
+<g fill="#bc481a"><title>H2.8  +5V</title>
+<circle cx="2420.0" cy="150.0" r="32"/>
+<circle cx="2420.0" cy="150.0" r="10" fill="white"/></g>
+<g fill="#405582"><title>H3.1  GND</title>
+<rect x="1688.0" y="218.0" width="64" height="64"/>
+<circle cx="1720.0" cy="250.0" r="10" fill="white"/></g>
+<g fill="#405582"><title>H3.2  GND</title>
+<circle cx="1820.0" cy="250.0" r="32"/>
+<circle cx="1820.0" cy="250.0" r="10" fill="white"/></g>
+<g fill="#405582"><title>H3.3  GND</title>
+<circle cx="1920.0" cy="250.0" r="32"/>
+<circle cx="1920.0" cy="250.0" r="10" fill="white"/></g>
+<g fill="#405582"><title>H3.4  GND</title>
+<circle cx="2020.0" cy="250.0" r="32"/>
+<circle cx="2020.0" cy="250.0" r="10" fill="white"/></g>
+<g fill="#405582"><title>H3.5  GND</title>
+<circle cx="2120.0" cy="250.0" r="32"/>
+<circle cx="2120.0" cy="250.0" r="10" fill="white"/></g>
+<g fill="#405582"><title>H3.6  GND</title>
+<circle cx="2220.0" cy="250.0" r="32"/>
+<circle cx="2220.0" cy="250.0" r="10" fill="white"/></g>
+<g fill="#405582"><title>H3.7  GND</title>
+<circle cx="2320.0" cy="250.0" r="32"/>
+<circle cx="2320.0" cy="250.0" r="10" fill="white"/></g>
+<g fill="#405582"><title>H3.8  GND</title>
+<circle cx="2420.0" cy="250.0" r="32"/>
+<circle cx="2420.0" cy="250.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>H4.1  B9</title>
+<rect x="1488.0" y="18.0" width="64" height="64"/>
+<circle cx="1520.0" cy="50.0" r="10" fill="white"/></g>
+<g fill="#bc481a"><title>H4.2  +5V</title>
+<circle cx="1520.0" cy="150.0" r="32"/>
+<circle cx="1520.0" cy="150.0" r="10" fill="white"/></g>
+<g fill="#405582"><title>H4.3  GND</title>
+<circle cx="1520.0" cy="250.0" r="32"/>
+<circle cx="1520.0" cy="250.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>H5.1  B8</title>
+<rect x="1388.0" y="18.0" width="64" height="64"/>
+<circle cx="1420.0" cy="50.0" r="10" fill="white"/></g>
+<g fill="#bc481a"><title>H5.2  +5V</title>
+<circle cx="1420.0" cy="150.0" r="32"/>
+<circle cx="1420.0" cy="150.0" r="10" fill="white"/></g>
+<g fill="#405582"><title>H5.3  GND</title>
+<circle cx="1420.0" cy="250.0" r="32"/>
+<circle cx="1420.0" cy="250.0" r="10" fill="white"/></g>
+<g fill="#bc481a"><title>H6.1  +5V</title>
+<rect x="3733.0" y="2438.0" width="64" height="64"/>
+<circle cx="3765.0" cy="2470.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>H6.2  A8</title>
+<circle cx="3765.0" cy="2570.0" r="32"/>
+<circle cx="3765.0" cy="2570.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>H6.3  A9</title>
+<circle cx="3765.0" cy="2670.0" r="32"/>
+<circle cx="3765.0" cy="2670.0" r="10" fill="white"/></g>
+<g fill="#405582"><title>H6.4  GND</title>
+<circle cx="3765.0" cy="2770.0" r="32"/>
+<circle cx="3765.0" cy="2770.0" r="10" fill="white"/></g>
+<g fill="#bc481a"><title>H7.1  +5V</title>
+<rect x="3533.0" y="2438.0" width="64" height="64"/>
+<circle cx="3565.0" cy="2470.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>H7.2  A21</title>
+<circle cx="3565.0" cy="2570.0" r="32"/>
+<circle cx="3565.0" cy="2570.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>H7.3  A22</title>
+<circle cx="3565.0" cy="2670.0" r="32"/>
+<circle cx="3565.0" cy="2670.0" r="10" fill="white"/></g>
+<g fill="#405582"><title>H7.4  GND</title>
+<circle cx="3565.0" cy="2770.0" r="32"/>
+<circle cx="3565.0" cy="2770.0" r="10" fill="white"/></g>
+<g fill="#bc481a"><title>H8.1  +5V</title>
+<rect x="3633.0" y="2438.0" width="64" height="64"/>
+<circle cx="3665.0" cy="2470.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>H8.2  B2</title>
+<circle cx="3665.0" cy="2570.0" r="32"/>
+<circle cx="3665.0" cy="2570.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>H8.3  B3</title>
+<circle cx="3665.0" cy="2670.0" r="32"/>
+<circle cx="3665.0" cy="2670.0" r="10" fill="white"/></g>
+<g fill="#405582"><title>H8.4  GND</title>
+<circle cx="3665.0" cy="2770.0" r="32"/>
+<circle cx="3665.0" cy="2770.0" r="10" fill="white"/></g>
+<g fill="#bc481a"><title>H9.1  VCC</title>
+<rect x="3443.0" y="218.0" width="64" height="64"/>
+<circle cx="3475.0" cy="250.0" r="10" fill="white"/></g>
+<g fill="#405582"><title>H9.2  GND</title>
+<circle cx="3475.0" cy="350.0" r="32"/>
+<circle cx="3475.0" cy="350.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>H9.3  A10</title>
+<circle cx="3475.0" cy="450.0" r="32"/>
+<circle cx="3475.0" cy="450.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>H9.4  A11</title>
+<circle cx="3475.0" cy="550.0" r="32"/>
+<circle cx="3475.0" cy="550.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>KEY1/A30.1  A30</title>
+<rect x="103.0" y="2439.02" width="64" height="64"/>
+<circle cx="135.0" cy="2471.02" r="10" fill="white"/></g>
+<g fill="#405582"><title>KEY1/A30.2  GND</title>
+<circle cx="135.0" cy="2298.98" r="32"/>
+<circle cx="135.0" cy="2298.98" r="10" fill="white"/></g>
+<g fill="#006c67"><title>KEY2/B11.1  B11</title>
+<rect x="103.0" y="2165.44" width="64" height="64"/>
+<circle cx="135.0" cy="2197.44" r="10" fill="white"/></g>
+<g fill="#405582"><title>KEY2/B11.2  GND</title>
+<circle cx="135.0" cy="2025.4" r="32"/>
+<circle cx="135.0" cy="2025.4" r="10" fill="white"/></g>
+<g fill="#006c67"><title>KEY3/B14.1  B14</title>
+<rect x="103.0" y="1900.23" width="64" height="64"/>
+<circle cx="135.0" cy="1932.23" r="10" fill="white"/></g>
+<g fill="#405582"><title>KEY3/B14.2  GND</title>
+<circle cx="135.0" cy="1760.19" r="32"/>
+<circle cx="135.0" cy="1760.19" r="10" fill="white"/></g>
+<g fill="#006c67"><title>KEY4/A18.1  A18</title>
+<rect x="103.0" y="1597.78" width="64" height="64"/>
+<circle cx="135.0" cy="1629.78" r="10" fill="white"/></g>
+<g fill="#405582"><title>KEY4/A18.2  GND</title>
+<circle cx="135.0" cy="1457.74" r="32"/>
+<circle cx="135.0" cy="1457.74" r="10" fill="white"/></g>
+<g fill="#405582"><title>P1.1  GND</title>
+<rect x="38.0" y="1208.0" width="64" height="64"/>
+<circle cx="70.0" cy="1240.0" r="10" fill="white"/></g>
+<g fill="#bc481a"><title>P1.2  12VI</title>
+<circle cx="70.0" cy="1040.0" r="32"/>
+<circle cx="70.0" cy="1040.0" r="10" fill="white"/></g>
+<g fill="#bc481a"><title>P2.1  VCC</title>
+<rect x="3288.0" y="118.0" width="64" height="64"/>
+<circle cx="3320.0" cy="150.0" r="10" fill="white"/></g>
+<g fill="#405582"><title>P2.2  GND</title>
+<circle cx="3220.0" cy="150.0" r="32"/>
+<circle cx="3220.0" cy="150.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>P2.3  B23</title>
+<circle cx="3120.0" cy="150.0" r="32"/>
+<circle cx="3120.0" cy="150.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>P2.4  B22</title>
+<circle cx="3020.0" cy="150.0" r="32"/>
+<circle cx="3020.0" cy="150.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>P2.5  B21</title>
+<circle cx="2920.0" cy="150.0" r="32"/>
+<circle cx="2920.0" cy="150.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>P2.6  B26</title>
+<circle cx="2820.0" cy="150.0" r="32"/>
+<circle cx="2820.0" cy="150.0" r="10" fill="white"/></g>
+<g fill="#a4b4bf"><title>P2.7  NC</title>
+<circle cx="2720.0" cy="150.0" r="32"/>
+<circle cx="2720.0" cy="150.0" r="10" fill="white"/></g>
+<g fill="#a4b4bf"><title>P2.8  NC</title>
+<circle cx="2620.0" cy="150.0" r="32"/>
+<circle cx="2620.0" cy="150.0" r="10" fill="white"/></g>
+<g fill="#bc481a"><title>PB1.1  VCC</title>
+<rect x="1040.98" y="323.0" width="44" height="44"/>
+<circle cx="1062.98" cy="345.0" r="7" fill="white"/></g>
+<g fill="#006c67"><title>PB1.2  $1N294</title>
+<circle cx="1129.91" cy="345.0" r="22"/>
+<circle cx="1129.91" cy="345.0" r="7" fill="white"/></g>
+<g fill="#bc481a"><title>PB2.1  VCC</title>
+<rect x="3761.22" y="1677.76" width="44" height="44"/>
+<circle cx="3783.22" cy="1699.76" r="7" fill="white"/></g>
+<g fill="#006c67"><title>PB2.2  $1N295</title>
+<circle cx="3783.22" cy="1766.69" r="22"/>
+<circle cx="3783.22" cy="1766.69" r="7" fill="white"/></g>
+<g fill="#006c67"><title>Q1.1  B17</title>
+<rect x="2970.6" y="1742.37" width="44" height="44"/>
+<circle cx="2992.6" cy="1764.37" r="7" fill="white"/></g>
+<g fill="#405582"><title>Q1.2  GND</title>
+<circle cx="3067.4" cy="1764.37" r="22"/>
+<circle cx="3067.4" cy="1764.37" r="7" fill="white"/></g>
+<g fill="#006c67"><title>Q1.3  $1N168</title>
+<circle cx="3030.0" cy="1685.63" r="22"/>
+<circle cx="3030.0" cy="1685.63" r="7" fill="white"/></g>
+<g fill="#006c67"><title>R1.1  B17</title>
+<rect x="2978.34" y="1803.0" width="44" height="44"/>
+<circle cx="3000.34" cy="1825.0" r="7" fill="white"/></g>
+<g fill="#405582"><title>R1.2  GND</title>
+<circle cx="3059.66" cy="1825.0" r="22"/>
+<circle cx="3059.66" cy="1825.0" r="7" fill="white"/></g>
+<g fill="#006c67"><title>R4.1  $1N295</title>
+<rect x="3761.22" y="1861.56" width="44" height="44"/>
+<circle cx="3783.22" cy="1883.56" r="7" fill="white"/></g>
+<g fill="#006c67"><title>R4.2  B27</title>
+<circle cx="3783.22" cy="1942.88" r="22"/>
+<circle cx="3783.22" cy="1942.88" r="7" fill="white"/></g>
+<g fill="#006c67"><title>R5.1  $1N294</title>
+<rect x="1224.78" y="323.0" width="44" height="44"/>
+<circle cx="1246.78" cy="345.0" r="7" fill="white"/></g>
+<g fill="#006c67"><title>R5.2  A25</title>
+<circle cx="1306.1" cy="345.0" r="22"/>
+<circle cx="1306.1" cy="345.0" r="7" fill="white"/></g>
+<g fill="#bc481a"><title>SW3.1  12VI</title>
+<rect x="449.02" y="439.1" width="64" height="64"/>
+<circle cx="481.02" cy="471.1" r="10" fill="white"/></g>
+<g fill="#bc481a"><title>SW3.2  12V</title>
+<circle cx="670.0" cy="471.1" r="32"/>
+<circle cx="670.0" cy="471.1" r="10" fill="white"/></g>
+<g fill="#a4b4bf"><title>SW3.3  NC</title>
+<circle cx="858.98" cy="471.1" r="32"/>
+<circle cx="858.98" cy="471.1" r="10" fill="white"/></g>
+<g fill="#a4b4bf"><title>SW3.4  NC</title>
+<circle cx="931.81" cy="108.9" r="32"/>
+<circle cx="931.81" cy="108.9" r="10" fill="white"/></g>
+<g fill="#a4b4bf"><title>SW3.5  NC</title>
+<circle cx="408.19" cy="108.9" r="32"/>
+<circle cx="408.19" cy="108.9" r="10" fill="white"/></g>
+<g fill="#405582"><title>U1.1  GND</title>
+<rect x="1389.59" y="2233.0" width="64" height="64"/>
+<circle cx="1421.59" cy="2265.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U1.10  B5</title>
+<circle cx="1821.59" cy="2165.0" r="32"/>
+<circle cx="1821.59" cy="2165.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U1.11  B15</title>
+<circle cx="1921.59" cy="2265.0" r="32"/>
+<circle cx="1921.59" cy="2265.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U1.12  A10</title>
+<circle cx="1921.59" cy="2165.0" r="32"/>
+<circle cx="1921.59" cy="2165.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U1.13  B16</title>
+<circle cx="2021.59" cy="2265.0" r="32"/>
+<circle cx="2021.59" cy="2265.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U1.14  A11</title>
+<circle cx="2021.59" cy="2165.0" r="32"/>
+<circle cx="2021.59" cy="2165.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U1.15  B2</title>
+<circle cx="2121.59" cy="2265.0" r="32"/>
+<circle cx="2121.59" cy="2265.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U1.16  B12</title>
+<circle cx="2121.59" cy="2165.0" r="32"/>
+<circle cx="2121.59" cy="2165.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U1.17  B3</title>
+<circle cx="2221.59" cy="2265.0" r="32"/>
+<circle cx="2221.59" cy="2265.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U1.18  B13</title>
+<circle cx="2221.59" cy="2165.0" r="32"/>
+<circle cx="2221.59" cy="2165.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U1.19  DIO</title>
+<circle cx="2321.59" cy="2265.0" r="32"/>
+<circle cx="2321.59" cy="2265.0" r="10" fill="white"/></g>
+<g fill="#405582"><title>U1.2  GND</title>
+<circle cx="1421.59" cy="2165.0" r="32"/>
+<circle cx="1421.59" cy="2165.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U1.20  CLK</title>
+<circle cx="2321.59" cy="2165.0" r="32"/>
+<circle cx="2321.59" cy="2165.0" r="10" fill="white"/></g>
+<g fill="#405582"><title>U1.21  GND</title>
+<circle cx="2421.59" cy="2265.0" r="32"/>
+<circle cx="2421.59" cy="2265.0" r="10" fill="white"/></g>
+<g fill="#a4b4bf"><title>U1.22  NC</title>
+<circle cx="2421.59" cy="2165.0" r="32"/>
+<circle cx="2421.59" cy="2165.0" r="10" fill="white"/></g>
+<g fill="#405582"><title>U1.23  GND</title>
+<circle cx="2521.59" cy="2265.0" r="32"/>
+<circle cx="2521.59" cy="2265.0" r="10" fill="white"/></g>
+<g fill="#bc481a"><title>U1.24  +5V</title>
+<circle cx="2521.59" cy="2165.0" r="32"/>
+<circle cx="2521.59" cy="2165.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U1.25  B6</title>
+<circle cx="2621.59" cy="2265.0" r="32"/>
+<circle cx="2621.59" cy="2265.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U1.26  B7</title>
+<circle cx="2621.59" cy="2165.0" r="32"/>
+<circle cx="2621.59" cy="2165.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U1.27  B8</title>
+<circle cx="2721.59" cy="2265.0" r="32"/>
+<circle cx="2721.59" cy="2265.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U1.28  B9</title>
+<circle cx="2721.59" cy="2165.0" r="32"/>
+<circle cx="2721.59" cy="2165.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U1.29  A12</title>
+<circle cx="2821.59" cy="2265.0" r="32"/>
+<circle cx="2821.59" cy="2265.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U1.3  A0</title>
+<circle cx="1521.59" cy="2265.0" r="32"/>
+<circle cx="1521.59" cy="2265.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U1.30  A13</title>
+<circle cx="2821.59" cy="2165.0" r="32"/>
+<circle cx="2821.59" cy="2165.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U1.31  B23</title>
+<circle cx="2921.59" cy="2265.0" r="32"/>
+<circle cx="2921.59" cy="2265.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U1.32  B26</title>
+<circle cx="2921.59" cy="2165.0" r="32"/>
+<circle cx="2921.59" cy="2165.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U1.33  B27</title>
+<circle cx="3021.59" cy="2265.0" r="32"/>
+<circle cx="3021.59" cy="2265.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U1.34  A29</title>
+<circle cx="3021.59" cy="2165.0" r="32"/>
+<circle cx="3021.59" cy="2165.0" r="10" fill="white"/></g>
+<g fill="#405582"><title>U1.35  AGND</title>
+<circle cx="3121.59" cy="2265.0" r="32"/>
+<circle cx="3121.59" cy="2265.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U1.36  CHIP</title>
+<circle cx="3121.59" cy="2165.0" r="32"/>
+<circle cx="3121.59" cy="2165.0" r="10" fill="white"/></g>
+<g fill="#405582"><title>U1.37  GND</title>
+<circle cx="3221.59" cy="2265.0" r="32"/>
+<circle cx="3221.59" cy="2265.0" r="10" fill="white"/></g>
+<g fill="#a4b4bf"><title>U1.38  NC</title>
+<circle cx="3221.59" cy="2165.0" r="32"/>
+<circle cx="3221.59" cy="2165.0" r="10" fill="white"/></g>
+<g fill="#405582"><title>U1.39  GND</title>
+<circle cx="3321.59" cy="2265.0" r="32"/>
+<circle cx="3321.59" cy="2265.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U1.4  A28</title>
+<circle cx="1521.59" cy="2165.0" r="32"/>
+<circle cx="1521.59" cy="2165.0" r="10" fill="white"/></g>
+<g fill="#bc481a"><title>U1.40  +5V</title>
+<circle cx="3321.59" cy="2165.0" r="32"/>
+<circle cx="3321.59" cy="2165.0" r="10" fill="white"/></g>
+<g fill="#405582"><title>U1.41  GND</title>
+<circle cx="3318.41" cy="865.0" r="32"/>
+<circle cx="3318.41" cy="865.0" r="10" fill="white"/></g>
+<g fill="#bc481a"><title>U1.42  +5V</title>
+<circle cx="3318.41" cy="765.0" r="32"/>
+<circle cx="3318.41" cy="765.0" r="10" fill="white"/></g>
+<g fill="#405582"><title>U1.43  GND</title>
+<circle cx="3218.41" cy="865.0" r="32"/>
+<circle cx="3218.41" cy="865.0" r="10" fill="white"/></g>
+<g fill="#a4b4bf"><title>U1.44  NC</title>
+<circle cx="3218.41" cy="765.0" r="32"/>
+<circle cx="3218.41" cy="765.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U1.45  RST</title>
+<circle cx="3118.41" cy="865.0" r="32"/>
+<circle cx="3118.41" cy="865.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U1.46  A18</title>
+<circle cx="3118.41" cy="765.0" r="32"/>
+<circle cx="3118.41" cy="765.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U1.47  B11</title>
+<circle cx="3018.41" cy="865.0" r="32"/>
+<circle cx="3018.41" cy="865.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U1.48  B14</title>
+<circle cx="3018.41" cy="765.0" r="32"/>
+<circle cx="3018.41" cy="765.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U1.49  B10</title>
+<circle cx="2918.41" cy="865.0" r="32"/>
+<circle cx="2918.41" cy="865.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U1.5  A1</title>
+<circle cx="1621.59" cy="2265.0" r="32"/>
+<circle cx="1621.59" cy="2265.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U1.50  A7</title>
+<circle cx="2918.41" cy="765.0" r="32"/>
+<circle cx="2918.41" cy="765.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U1.51  B0</title>
+<circle cx="2818.41" cy="865.0" r="32"/>
+<circle cx="2818.41" cy="865.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U1.52  B1</title>
+<circle cx="2818.41" cy="765.0" r="32"/>
+<circle cx="2818.41" cy="765.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U1.53  A30</title>
+<circle cx="2718.41" cy="865.0" r="32"/>
+<circle cx="2718.41" cy="865.0" r="10" fill="white"/></g>
+<g fill="#405582"><title>U1.54  GND</title>
+<circle cx="2718.41" cy="765.0" r="32"/>
+<circle cx="2718.41" cy="765.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U1.55  B21</title>
+<circle cx="2618.41" cy="865.0" r="32"/>
+<circle cx="2618.41" cy="865.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U1.56  B22</title>
+<circle cx="2618.41" cy="765.0" r="32"/>
+<circle cx="2618.41" cy="765.0" r="10" fill="white"/></g>
+<g fill="#405582"><title>U1.57  GND</title>
+<circle cx="2518.41" cy="865.0" r="32"/>
+<circle cx="2518.41" cy="865.0" r="10" fill="white"/></g>
+<g fill="#bc481a"><title>U1.58  +5V</title>
+<circle cx="2518.41" cy="765.0" r="32"/>
+<circle cx="2518.41" cy="765.0" r="10" fill="white"/></g>
+<g fill="#405582"><title>U1.59  GND</title>
+<circle cx="2418.41" cy="865.0" r="32"/>
+<circle cx="2418.41" cy="865.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U1.6  A31</title>
+<circle cx="1621.59" cy="2165.0" r="32"/>
+<circle cx="1621.59" cy="2165.0" r="10" fill="white"/></g>
+<g fill="#a4b4bf"><title>U1.60  NC</title>
+<circle cx="2418.41" cy="765.0" r="32"/>
+<circle cx="2418.41" cy="765.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U1.61  A2</title>
+<circle cx="2318.41" cy="865.0" r="32"/>
+<circle cx="2318.41" cy="865.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U1.62  A23</title>
+<circle cx="2318.41" cy="765.0" r="32"/>
+<circle cx="2318.41" cy="765.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U1.63  B19</title>
+<circle cx="2218.41" cy="865.0" r="32"/>
+<circle cx="2218.41" cy="865.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U1.64  A21</title>
+<circle cx="2218.41" cy="765.0" r="32"/>
+<circle cx="2218.41" cy="765.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U1.65  B17</title>
+<circle cx="2118.41" cy="865.0" r="32"/>
+<circle cx="2118.41" cy="865.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U1.66  B18</title>
+<circle cx="2118.41" cy="765.0" r="32"/>
+<circle cx="2118.41" cy="765.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U1.67  A16</title>
+<circle cx="2018.41" cy="865.0" r="32"/>
+<circle cx="2018.41" cy="865.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U1.68  A17</title>
+<circle cx="2018.41" cy="765.0" r="32"/>
+<circle cx="2018.41" cy="765.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U1.69  A14</title>
+<circle cx="1918.41" cy="865.0" r="32"/>
+<circle cx="1918.41" cy="865.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U1.7  A8</title>
+<circle cx="1721.59" cy="2265.0" r="32"/>
+<circle cx="1721.59" cy="2265.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U1.70  A15</title>
+<circle cx="1918.41" cy="765.0" r="32"/>
+<circle cx="1918.41" cy="765.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U1.71  B20</title>
+<circle cx="1818.41" cy="865.0" r="32"/>
+<circle cx="1818.41" cy="865.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U1.72  A22</title>
+<circle cx="1818.41" cy="765.0" r="32"/>
+<circle cx="1818.41" cy="765.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U1.73  B25</title>
+<circle cx="1718.41" cy="865.0" r="32"/>
+<circle cx="1718.41" cy="865.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U1.74  B24</title>
+<circle cx="1718.41" cy="765.0" r="32"/>
+<circle cx="1718.41" cy="765.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U1.75  A25</title>
+<circle cx="1618.41" cy="865.0" r="32"/>
+<circle cx="1618.41" cy="865.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U1.76  A24</title>
+<circle cx="1618.41" cy="765.0" r="32"/>
+<circle cx="1618.41" cy="765.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U1.77  A27</title>
+<circle cx="1518.41" cy="865.0" r="32"/>
+<circle cx="1518.41" cy="865.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U1.78  A26</title>
+<circle cx="1518.41" cy="765.0" r="32"/>
+<circle cx="1518.41" cy="765.0" r="10" fill="white"/></g>
+<g fill="#405582"><title>U1.79  GND</title>
+<circle cx="1418.41" cy="865.0" r="32"/>
+<circle cx="1418.41" cy="865.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U1.8  B4</title>
+<circle cx="1721.59" cy="2165.0" r="32"/>
+<circle cx="1721.59" cy="2165.0" r="10" fill="white"/></g>
+<g fill="#405582"><title>U1.80  GND</title>
+<circle cx="1418.41" cy="765.0" r="32"/>
+<circle cx="1418.41" cy="765.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U1.9  A9</title>
+<circle cx="1821.59" cy="2265.0" r="32"/>
+<circle cx="1821.59" cy="2265.0" r="10" fill="white"/></g>
+<g fill="#405582"><title>U2.1  GND</title>
+<rect x="1388.0" y="2638.0" width="64" height="64"/>
+<circle cx="1420.0" cy="2670.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U2.10  A9</title>
+<circle cx="1820.0" cy="2570.0" r="32"/>
+<circle cx="1820.0" cy="2570.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U2.11  A10</title>
+<circle cx="1920.0" cy="2670.0" r="32"/>
+<circle cx="1920.0" cy="2670.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U2.12  B15</title>
+<circle cx="1920.0" cy="2570.0" r="32"/>
+<circle cx="1920.0" cy="2570.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U2.13  A11</title>
+<circle cx="2020.0" cy="2670.0" r="32"/>
+<circle cx="2020.0" cy="2670.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U2.14  B16</title>
+<circle cx="2020.0" cy="2570.0" r="32"/>
+<circle cx="2020.0" cy="2570.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U2.15  B12</title>
+<circle cx="2120.0" cy="2670.0" r="32"/>
+<circle cx="2120.0" cy="2670.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U2.16  B2</title>
+<circle cx="2120.0" cy="2570.0" r="32"/>
+<circle cx="2120.0" cy="2570.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U2.17  B13</title>
+<circle cx="2220.0" cy="2670.0" r="32"/>
+<circle cx="2220.0" cy="2670.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U2.18  B3</title>
+<circle cx="2220.0" cy="2570.0" r="32"/>
+<circle cx="2220.0" cy="2570.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U2.19  CLK</title>
+<circle cx="2320.0" cy="2670.0" r="32"/>
+<circle cx="2320.0" cy="2670.0" r="10" fill="white"/></g>
+<g fill="#405582"><title>U2.2  GND</title>
+<circle cx="1420.0" cy="2570.0" r="32"/>
+<circle cx="1420.0" cy="2570.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U2.20  DIO</title>
+<circle cx="2320.0" cy="2570.0" r="32"/>
+<circle cx="2320.0" cy="2570.0" r="10" fill="white"/></g>
+<g fill="#a4b4bf"><title>U2.21  NC</title>
+<circle cx="2420.0" cy="2670.0" r="32"/>
+<circle cx="2420.0" cy="2670.0" r="10" fill="white"/></g>
+<g fill="#405582"><title>U2.22  GND</title>
+<circle cx="2420.0" cy="2570.0" r="32"/>
+<circle cx="2420.0" cy="2570.0" r="10" fill="white"/></g>
+<g fill="#bc481a"><title>U2.23  +5V</title>
+<circle cx="2520.0" cy="2670.0" r="32"/>
+<circle cx="2520.0" cy="2670.0" r="10" fill="white"/></g>
+<g fill="#405582"><title>U2.24  GND</title>
+<circle cx="2520.0" cy="2570.0" r="32"/>
+<circle cx="2520.0" cy="2570.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U2.25  B7</title>
+<circle cx="2620.0" cy="2670.0" r="32"/>
+<circle cx="2620.0" cy="2670.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U2.26  B6</title>
+<circle cx="2620.0" cy="2570.0" r="32"/>
+<circle cx="2620.0" cy="2570.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U2.27  B9</title>
+<circle cx="2720.0" cy="2670.0" r="32"/>
+<circle cx="2720.0" cy="2670.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U2.28  B8</title>
+<circle cx="2720.0" cy="2570.0" r="32"/>
+<circle cx="2720.0" cy="2570.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U2.29  A13</title>
+<circle cx="2820.0" cy="2670.0" r="32"/>
+<circle cx="2820.0" cy="2670.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U2.3  A28</title>
+<circle cx="1520.0" cy="2670.0" r="32"/>
+<circle cx="1520.0" cy="2670.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U2.30  A12</title>
+<circle cx="2820.0" cy="2570.0" r="32"/>
+<circle cx="2820.0" cy="2570.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U2.31  B26</title>
+<circle cx="2920.0" cy="2670.0" r="32"/>
+<circle cx="2920.0" cy="2670.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U2.32  B23</title>
+<circle cx="2920.0" cy="2570.0" r="32"/>
+<circle cx="2920.0" cy="2570.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U2.33  A29</title>
+<circle cx="3020.0" cy="2670.0" r="32"/>
+<circle cx="3020.0" cy="2670.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U2.34  B27</title>
+<circle cx="3020.0" cy="2570.0" r="32"/>
+<circle cx="3020.0" cy="2570.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U2.35  CHIP</title>
+<circle cx="3120.0" cy="2670.0" r="32"/>
+<circle cx="3120.0" cy="2670.0" r="10" fill="white"/></g>
+<g fill="#405582"><title>U2.36  AGND</title>
+<circle cx="3120.0" cy="2570.0" r="32"/>
+<circle cx="3120.0" cy="2570.0" r="10" fill="white"/></g>
+<g fill="#a4b4bf"><title>U2.37  NC</title>
+<circle cx="3220.0" cy="2670.0" r="32"/>
+<circle cx="3220.0" cy="2670.0" r="10" fill="white"/></g>
+<g fill="#405582"><title>U2.38  GND</title>
+<circle cx="3220.0" cy="2570.0" r="32"/>
+<circle cx="3220.0" cy="2570.0" r="10" fill="white"/></g>
+<g fill="#bc481a"><title>U2.39  +5V</title>
+<circle cx="3320.0" cy="2670.0" r="32"/>
+<circle cx="3320.0" cy="2670.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U2.4  A0</title>
+<circle cx="1520.0" cy="2570.0" r="32"/>
+<circle cx="1520.0" cy="2570.0" r="10" fill="white"/></g>
+<g fill="#405582"><title>U2.40  GND</title>
+<circle cx="3320.0" cy="2570.0" r="32"/>
+<circle cx="3320.0" cy="2570.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U2.5  A31</title>
+<circle cx="1620.0" cy="2670.0" r="32"/>
+<circle cx="1620.0" cy="2670.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U2.6  A1</title>
+<circle cx="1620.0" cy="2570.0" r="32"/>
+<circle cx="1620.0" cy="2570.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U2.7  B4</title>
+<circle cx="1720.0" cy="2670.0" r="32"/>
+<circle cx="1720.0" cy="2670.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U2.8  A8</title>
+<circle cx="1720.0" cy="2570.0" r="32"/>
+<circle cx="1720.0" cy="2570.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U2.9  B5</title>
+<circle cx="1820.0" cy="2670.0" r="32"/>
+<circle cx="1820.0" cy="2670.0" r="10" fill="white"/></g>
+<g fill="#405582"><title>U3.1  GND</title>
+<rect x="1388.0" y="418.0" width="64" height="64"/>
+<circle cx="1420.0" cy="450.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U3.10  B20</title>
+<circle cx="1820.0" cy="350.0" r="32"/>
+<circle cx="1820.0" cy="350.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U3.11  A15</title>
+<circle cx="1920.0" cy="450.0" r="32"/>
+<circle cx="1920.0" cy="450.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U3.12  A14</title>
+<circle cx="1920.0" cy="350.0" r="32"/>
+<circle cx="1920.0" cy="350.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U3.13  A17</title>
+<circle cx="2020.0" cy="450.0" r="32"/>
+<circle cx="2020.0" cy="450.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U3.14  A16</title>
+<circle cx="2020.0" cy="350.0" r="32"/>
+<circle cx="2020.0" cy="350.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U3.15  B18</title>
+<circle cx="2120.0" cy="450.0" r="32"/>
+<circle cx="2120.0" cy="450.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U3.16  B17</title>
+<circle cx="2120.0" cy="350.0" r="32"/>
+<circle cx="2120.0" cy="350.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U3.17  A21</title>
+<circle cx="2220.0" cy="450.0" r="32"/>
+<circle cx="2220.0" cy="450.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U3.18  B19</title>
+<circle cx="2220.0" cy="350.0" r="32"/>
+<circle cx="2220.0" cy="350.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U3.19  A23</title>
+<circle cx="2320.0" cy="450.0" r="32"/>
+<circle cx="2320.0" cy="450.0" r="10" fill="white"/></g>
+<g fill="#405582"><title>U3.2  GND</title>
+<circle cx="1420.0" cy="350.0" r="32"/>
+<circle cx="1420.0" cy="350.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U3.20  A2</title>
+<circle cx="2320.0" cy="350.0" r="32"/>
+<circle cx="2320.0" cy="350.0" r="10" fill="white"/></g>
+<g fill="#a4b4bf"><title>U3.21  NC</title>
+<circle cx="2420.0" cy="450.0" r="32"/>
+<circle cx="2420.0" cy="450.0" r="10" fill="white"/></g>
+<g fill="#405582"><title>U3.22  GND</title>
+<circle cx="2420.0" cy="350.0" r="32"/>
+<circle cx="2420.0" cy="350.0" r="10" fill="white"/></g>
+<g fill="#bc481a"><title>U3.23  +5V</title>
+<circle cx="2520.0" cy="450.0" r="32"/>
+<circle cx="2520.0" cy="450.0" r="10" fill="white"/></g>
+<g fill="#405582"><title>U3.24  GND</title>
+<circle cx="2520.0" cy="350.0" r="32"/>
+<circle cx="2520.0" cy="350.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U3.25  B22</title>
+<circle cx="2620.0" cy="450.0" r="32"/>
+<circle cx="2620.0" cy="450.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U3.26  B21</title>
+<circle cx="2620.0" cy="350.0" r="32"/>
+<circle cx="2620.0" cy="350.0" r="10" fill="white"/></g>
+<g fill="#405582"><title>U3.27  GND</title>
+<circle cx="2720.0" cy="450.0" r="32"/>
+<circle cx="2720.0" cy="450.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U3.28  A30</title>
+<circle cx="2720.0" cy="350.0" r="32"/>
+<circle cx="2720.0" cy="350.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U3.29  B1</title>
+<circle cx="2820.0" cy="450.0" r="32"/>
+<circle cx="2820.0" cy="450.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U3.3  A26</title>
+<circle cx="1520.0" cy="450.0" r="32"/>
+<circle cx="1520.0" cy="450.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U3.30  B0</title>
+<circle cx="2820.0" cy="350.0" r="32"/>
+<circle cx="2820.0" cy="350.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U3.31  A7</title>
+<circle cx="2920.0" cy="450.0" r="32"/>
+<circle cx="2920.0" cy="450.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U3.32  B10</title>
+<circle cx="2920.0" cy="350.0" r="32"/>
+<circle cx="2920.0" cy="350.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U3.33  B14</title>
+<circle cx="3020.0" cy="450.0" r="32"/>
+<circle cx="3020.0" cy="450.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U3.34  B11</title>
+<circle cx="3020.0" cy="350.0" r="32"/>
+<circle cx="3020.0" cy="350.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U3.35  A18</title>
+<circle cx="3120.0" cy="450.0" r="32"/>
+<circle cx="3120.0" cy="450.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U3.36  RST</title>
+<circle cx="3120.0" cy="350.0" r="32"/>
+<circle cx="3120.0" cy="350.0" r="10" fill="white"/></g>
+<g fill="#a4b4bf"><title>U3.37  NC</title>
+<circle cx="3220.0" cy="450.0" r="32"/>
+<circle cx="3220.0" cy="450.0" r="10" fill="white"/></g>
+<g fill="#405582"><title>U3.38  GND</title>
+<circle cx="3220.0" cy="350.0" r="32"/>
+<circle cx="3220.0" cy="350.0" r="10" fill="white"/></g>
+<g fill="#bc481a"><title>U3.39  +5V</title>
+<circle cx="3320.0" cy="450.0" r="32"/>
+<circle cx="3320.0" cy="450.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U3.4  A27</title>
+<circle cx="1520.0" cy="350.0" r="32"/>
+<circle cx="1520.0" cy="350.0" r="10" fill="white"/></g>
+<g fill="#405582"><title>U3.40  GND</title>
+<circle cx="3320.0" cy="350.0" r="32"/>
+<circle cx="3320.0" cy="350.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U3.5  A24</title>
+<circle cx="1620.0" cy="450.0" r="32"/>
+<circle cx="1620.0" cy="450.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U3.6  A25</title>
+<circle cx="1620.0" cy="350.0" r="32"/>
+<circle cx="1620.0" cy="350.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U3.7  B24</title>
+<circle cx="1720.0" cy="450.0" r="32"/>
+<circle cx="1720.0" cy="450.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U3.8  B25</title>
+<circle cx="1720.0" cy="350.0" r="32"/>
+<circle cx="1720.0" cy="350.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U3.9  A22</title>
+<circle cx="1820.0" cy="450.0" r="32"/>
+<circle cx="1820.0" cy="450.0" r="10" fill="white"/></g>
+<g fill="#405582"><title>U5.1  GND</title>
+<rect x="2218.0" y="2818.0" width="64" height="64"/>
+<circle cx="2250.0" cy="2850.0" r="10" fill="white"/></g>
+<g fill="#bc481a"><title>U5.2  VCC</title>
+<circle cx="2350.0" cy="2850.0" r="32"/>
+<circle cx="2350.0" cy="2850.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U5.3  A31</title>
+<circle cx="2450.0" cy="2850.0" r="32"/>
+<circle cx="2450.0" cy="2850.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U5.4  A28</title>
+<circle cx="2550.0" cy="2850.0" r="32"/>
+<circle cx="2550.0" cy="2850.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U6.1  B15</title>
+<rect x="503.0" y="3143.0" width="64" height="64"/>
+<circle cx="535.0" cy="3175.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U6.10  BO1</title>
+<circle cx="1135.0" cy="2545.08" r="32"/>
+<circle cx="1135.0" cy="2545.08" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U6.11  BO2</title>
+<circle cx="1035.0" cy="2545.08" r="32"/>
+<circle cx="1035.0" cy="2545.08" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U6.12  AO2</title>
+<circle cx="935.0" cy="2545.08" r="32"/>
+<circle cx="935.0" cy="2545.08" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U6.13  AO1</title>
+<circle cx="835.0" cy="2545.08" r="32"/>
+<circle cx="835.0" cy="2545.08" r="10" fill="white"/></g>
+<g fill="#405582"><title>U6.14  GND</title>
+<circle cx="735.0" cy="2545.08" r="32"/>
+<circle cx="735.0" cy="2545.08" r="10" fill="white"/></g>
+<g fill="#bc481a"><title>U6.15  VCC</title>
+<circle cx="635.0" cy="2545.08" r="32"/>
+<circle cx="635.0" cy="2545.08" r="10" fill="white"/></g>
+<g fill="#bc481a"><title>U6.16  12V</title>
+<circle cx="535.0" cy="2545.08" r="32"/>
+<circle cx="535.0" cy="2545.08" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U6.2  A12</title>
+<circle cx="635.0" cy="3175.0" r="32"/>
+<circle cx="635.0" cy="3175.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U6.3  A13</title>
+<circle cx="735.0" cy="3175.0" r="32"/>
+<circle cx="735.0" cy="3175.0" r="10" fill="white"/></g>
+<g fill="#bc481a"><title>U6.4  VCC</title>
+<circle cx="835.0" cy="3175.0" r="32"/>
+<circle cx="835.0" cy="3175.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U6.5  B0</title>
+<circle cx="935.0" cy="3175.0" r="32"/>
+<circle cx="935.0" cy="3175.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U6.6  B1</title>
+<circle cx="1035.0" cy="3175.0" r="32"/>
+<circle cx="1035.0" cy="3175.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U6.7  B16</title>
+<circle cx="1135.0" cy="3175.0" r="32"/>
+<circle cx="1135.0" cy="3175.0" r="10" fill="white"/></g>
+<g fill="#405582"><title>U6.8  GND</title>
+<circle cx="1235.0" cy="3175.0" r="32"/>
+<circle cx="1235.0" cy="3175.0" r="10" fill="white"/></g>
+<g fill="#405582"><title>U6.9  GND</title>
+<circle cx="1235.0" cy="2545.08" r="32"/>
+<circle cx="1235.0" cy="2545.08" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U7.1  BO2</title>
+<rect x="2746.45" y="2928.0" width="64" height="64"/>
+<circle cx="2778.45" cy="2960.0" r="10" fill="white"/></g>
+<g fill="#bc481a"><title>U7.2  +5V</title>
+<circle cx="2876.88" cy="2960.0" r="32"/>
+<circle cx="2876.88" cy="2960.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U7.3  A17</title>
+<circle cx="2975.31" cy="2960.0" r="32"/>
+<circle cx="2975.31" cy="2960.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U7.4  A24</title>
+<circle cx="3073.73" cy="2960.0" r="32"/>
+<circle cx="3073.73" cy="2960.0" r="10" fill="white"/></g>
+<g fill="#405582"><title>U7.5  GND</title>
+<circle cx="3172.16" cy="2960.0" r="32"/>
+<circle cx="3172.16" cy="2960.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U7.6  BO1</title>
+<circle cx="3270.58" cy="2960.0" r="32"/>
+<circle cx="3270.58" cy="2960.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U8.1  AO2</title>
+<rect x="1437.42" y="2928.0" width="64" height="64"/>
+<circle cx="1469.42" cy="2960.0" r="10" fill="white"/></g>
+<g fill="#bc481a"><title>U8.2  +5V</title>
+<circle cx="1567.85" cy="2960.0" r="32"/>
+<circle cx="1567.85" cy="2960.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U8.3  A15</title>
+<circle cx="1666.28" cy="2960.0" r="32"/>
+<circle cx="1666.28" cy="2960.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U8.4  A16</title>
+<circle cx="1764.7" cy="2960.0" r="32"/>
+<circle cx="1764.7" cy="2960.0" r="10" fill="white"/></g>
+<g fill="#405582"><title>U8.5  GND</title>
+<circle cx="1863.13" cy="2960.0" r="32"/>
+<circle cx="1863.13" cy="2960.0" r="10" fill="white"/></g>
+<g fill="#006c67"><title>U8.6  AO1</title>
+<circle cx="1961.55" cy="2960.0" r="32"/>
+<circle cx="1961.55" cy="2960.0" r="10" fill="white"/></g>
+<g fill="#bc481a"><title>U9.1  +5V</title>
+<rect x="462.65" y="2333.0" width="64" height="64"/>
+<circle cx="494.65" cy="2365.0" r="10" fill="white"/></g>
+<g fill="#bc481a"><title>U9.10  12V</title>
+<circle cx="497.96" cy="615.0" r="32"/>
+<circle cx="497.96" cy="615.0" r="10" fill="white"/></g>
+<g fill="#bc481a"><title>U9.11  12V</title>
+<circle cx="597.96" cy="615.0" r="32"/>
+<circle cx="597.96" cy="615.0" r="10" fill="white"/></g>
+<g fill="#405582"><title>U9.12  GND</title>
+<circle cx="697.64" cy="615.0" r="32"/>
+<circle cx="697.64" cy="615.0" r="10" fill="white"/></g>
+<g fill="#405582"><title>U9.13  GND</title>
+<circle cx="797.64" cy="615.0" r="32"/>
+<circle cx="797.64" cy="615.0" r="10" fill="white"/></g>
+<g fill="#405582"><title>U9.14  GND</title>
+<circle cx="897.64" cy="615.0" r="32"/>
+<circle cx="897.64" cy="615.0" r="10" fill="white"/></g>
+<g fill="#bc481a"><title>U9.2  +5V</title>
+<circle cx="594.65" cy="2365.0" r="32"/>
+<circle cx="594.65" cy="2365.0" r="10" fill="white"/></g>
+<g fill="#405582"><title>U9.3  GND</title>
+<circle cx="694.65" cy="2365.0" r="32"/>
+<circle cx="694.65" cy="2365.0" r="10" fill="white"/></g>
+<g fill="#405582"><title>U9.4  GND</title>
+<circle cx="794.65" cy="2365.0" r="32"/>
+<circle cx="794.65" cy="2365.0" r="10" fill="white"/></g>
+<g fill="#405582"><title>U9.5  GND</title>
+<circle cx="940.0" cy="1965.0" r="32"/>
+<circle cx="940.0" cy="1965.0" r="10" fill="white"/></g>
+<g fill="#405582"><title>U9.6  GND</title>
+<circle cx="940.0" cy="1865.0" r="32"/>
+<circle cx="940.0" cy="1865.0" r="10" fill="white"/></g>
+<g fill="#bc481a"><title>U9.7  VCC</title>
+<circle cx="940.0" cy="1765.0" r="32"/>
+<circle cx="940.0" cy="1765.0" r="10" fill="white"/></g>
+<g fill="#bc481a"><title>U9.8  VCC</title>
+<circle cx="940.0" cy="1665.0" r="32"/>
+<circle cx="940.0" cy="1665.0" r="10" fill="white"/></g>
+<g fill="#bc481a"><title>U9.9  12V</title>
+<circle cx="397.96" cy="615.0" r="32"/>
+<circle cx="397.96" cy="615.0" r="10" fill="white"/></g>
+</g></svg>
